@@ -5,11 +5,19 @@ form wel of geen label/placeholder
 waar mag h1 gebruikt worden etc.
 responsive
 plaatjes een hover titel of niet?
+aria/rules
 
 ## Accessible site for people with disabilities
 To make the site accessible for people with disabilities there is a lot that can be done. On <a href="https://www.w3.org/TR/WCAG20/">Web Content Accessibility Guidelines (WCAG) 2.0</a> there are a lot of guidelines to help make the site more accessible for people with a lot of different disabilities, such as audio and visual disabilities.
 
-One way to make the site more accessible is to make the content of the site operable through a keyboard interface. For example, a form could be accessible by pressing the tab button. When clicking the tab the focus will jump to the next input field. Futhermore the form could maybe be submitted by pressing the enter button. The operable keyboard interface could also be implemented for scrolling through a page.
+One way to make the site more accessible is to make the content of the site [operable through a keyboard interface](https://www.w3.org/TR/WCAG20/#keyboard-operation). For example, a form could be accessible by pressing the tab button. When clicking the tab the focus will jump to the next input field. Futhermore the form could maybe be submitted by pressing the enter button. The operable keyboard interface could also be implemented for scrolling through a page.
+
+To make [form fields more understandable](https://www.w3.org/TR/WCAG20/#minimize-error) each field should have a label that describes what the input should be. Furthermore it should also check for errors. If an error occurs when filling out the form the field should notify the user which field is wrong and why.
+
+For a screen reader to read the text in the right language the language attribute has to be defined: `<html lang="en">`. This is necessary for visual impaired people to still hear what is on the page.
+
+In de onderstaande link zijn nog meer accessible dingetjes waar naar gekeken kan worden
+[http://a11yproject.com/checklist.html](http://a11yproject.com/checklist.html)
 
 ## SEO
 There are a few HTML5 elements that help define the different parts a website consists of. There are three basic elementsthat divide the page into three parts: 
