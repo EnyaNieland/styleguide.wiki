@@ -5,20 +5,27 @@ form wel of geen label/placeholder
 waar mag h1 gebruikt worden etc.
 responsive
 plaatjes een hover titel of niet?
-SEO
 
-Each page should be divided into three sections, namely a header, a footer and a content. The content can change based on the page, where the header and footer will (basically) stay the same for each page.
+## Accessible site for people with disabilities
+To make the site accessible for people with disabilities there is a lot that can be done. On <a href="https://www.w3.org/TR/WCAG20/">Web Content Accessibility Guidelines (WCAG) 2.0</a> there are a lot of guidelines to help make the site more accessible for people with a lot of different disabilities, such as audio and visual disabilities.
 
-## Header
-The header will always stick to the top of the page. It will consists of only a few elements, the logo and name of the VU, a language switcher (to change the site to english or dutch), a search button and the menu.
+One way to make the site more accessible is to make the content of the site operable through a keyboard interface. For example, a form could be accessible by pressing the tab button. When clicking the tab the focus will jump to the next input field. Futhermore the form could maybe be submitted by pressing the enter button. The operable keyboard interface could also be implemented for scrolling through a page.
 
 ## SEO
 There are a few HTML5 elements that help define the different parts a website consists of. There are three basic elementsthat divide the page into three parts: 
-* `<header>`: The header is at the top of each page and will consist of only a few elements, such as logo, menu and search engine.
+* `<header>`: The header is positioned at the top of each page and will consist of only a few elements, such as logo, menu and search engine.
 * `<main>`: The main of the page consists of all information relevant to the specific page. This can consist of texts, videos, images etc.
 * `<footer>`: The footer is placed at the bottom of the page. A footer could be used to show an extra menu, that is less relevant than the main menu, or to link to social media.
 
-The elements described above can be used within the header, main and footer.
+The body of the HTMLdocument will then be as follows: 
+
+    <body>
+	<header></header>
+	<main></main>
+	<footer></footer>
+    </body>
+
+The elements described below can be used within the header, main and footer.
 
 * `<article>`: An article or blogpost could be wrapped in here.
 * `<aside>`: This sections should be used around a sidebar of a page.
@@ -30,3 +37,5 @@ The elements described above can be used within the header, main and footer.
 * `<section>`: Every new section on the page should be wrapped in a section tag. This to clearify when a new part of text starts.
 * `<time>`: Defines the time
 * `<video>`: This is used for videos on the website. Using this tag ensures cross-browser compatibility.
+
+The above mentioned elements are a basis to improve the SEO of a website. However a lot more tools can be used to improve the SEO. For Example <a href="http://schema.org/docs/gs.html">schema</a> and metadata.
