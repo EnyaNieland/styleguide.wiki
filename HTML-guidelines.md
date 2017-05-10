@@ -9,12 +9,11 @@ Within the HTML `<body>` element three main tags are placed, namely:
 * `<footer>`: The footer is placed at the bottom of the page. A footer could be used to show an extra menu, that is less relevant than the main menu, or to link to social media.
 
 Inside of these three HTML tags all other HTML tags can be placed. The most known and important ones are: 
-* `<h1>`
-* `<h2>`
-* `<title>`
-* `<p>`
-* `<ul>`
-* `<ol>`
+* `<h1>` -  `<h6>`: each header will be described using this element
+* `<title>`: to describe the name of the website
+* `<p>`: for each paragraph of text
+* `<ul>`: for unordered lists (menu)
+* `<ol>`: for ordered lists
 
 HTML5 provides some semantic tags that will also improve SEO, such as:
 * `<article>`: An article or blogpost could be wrapped in here.
