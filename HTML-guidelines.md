@@ -10,7 +10,7 @@ Within the HTML `<body>` element three main tags are placed, namely:
 
 Inside of these three HTML tags all other HTML tags can be placed. The most known and important ones are: 
 * `<h1>` -  `<h6>`: each header will be described using this element
-* `<title>`: to describe the name of the website
+* `<title>`: to describe the name of the website (if it has less than 75 characters the whole title will be displayed by search engines)
 * `<p>`: for each paragraph of text
 * `<ul>`: for unordered lists (menu)
 * `<ol>`: for ordered lists
@@ -27,19 +27,21 @@ HTML5 provides some semantic tags that will also improve SEO, such as:
 * `<time>`: Defines the time
 * `<video>`: This is used for videos on the website. Using this tag ensures cross-browser compatibility.
 
-Other HTML tags such as `<div>`, `<table>`, `<ul>` can of course also be used as long as they are placed within the header, main and footer.
-
 The `<header>` and `<footer>` elements can also be used within an `<article>`. The `<header>` then contains the title of the article, the subtitle if present, and an introductory paragraph. The `<footer>` element contains authorship information, copyright information, contact information, sitemap, back to top links, and related documents.
+
+Other HTML elements, such as `<div>` elements, can ofcourse be used as well. But they are not essential to improving SEO.
 
 There are a lot of other ways to improve SEO, but HTML is the foundation.
 
 
 ## Disabilities
 * http://a11yproject.com/checklist.html
+People with disabilities should also be able to use a website. To help them some rules should be applied to the website to make it accessible to everyone.
 
-### Visueel
-* tot 200% zoom goede functionaliteit en weergave van site
-* fig captions
+### Visual Disability
+People with a visual disability could be blind or have impaired vision. To make sure they will be able to either see the website or use a screen reader to read the content of the website the following rules have to apply to the website:
+* The website should be fully functional up to 200% zoom
+* Figures should have captions, this way a screen reader can read the caption and people still know there is an image and what it displays
 
 #### [Screen reader gebruik](http://webaim.org/techniques/screenreader/) 
 * `<html lang='en'>` specificeer de taal
